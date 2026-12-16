@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lastUpdatedAt": "2026-11-20T11:27:53.436Z",
-  "lastCheckedAt": "2026-12-15T12:36:06.771Z",
+  "lastCheckedAt": "2026-12-16T06:29:25.224Z",
   "board": [],
   "retired": [
     {
@@ -160,20 +160,20 @@
       "consecutiveFailures": 0,
       "lastFailureAt": "2026-09-22T04:46:58.780Z",
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T12:36:07.529Z",
+      "lastSuccessAt": "2026-12-16T06:29:26.038Z",
       "etag": null,
       "lastModified": "Mon, 14 Dec 2026 02:52:52 GMT"
     },
     "malolos-cio-facebook": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T12:36:06.818Z",
+      "lastSuccessAt": "2026-12-16T06:29:25.275Z",
       "lastError": null,
       "etag": null,
       "lastModified": null
     },
     "bulacan-province": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T12:36:10.981Z",
+      "lastSuccessAt": "2026-12-16T06:29:29.442Z",
       "lastError": null,
       "etag": "\"95ee8b7989b3509e2ea12606ff985e1b-gzip\"",
       "lastModified": "Tue, 15 Dec 2026 08:42:58 GMT",
@@ -181,14 +181,14 @@
     },
     "pagasa-severe-weather": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T12:36:10.319Z",
+      "lastSuccessAt": "2026-12-16T06:29:28.729Z",
       "lastError": null,
       "etag": null,
       "lastModified": null,
       "lastFailureAt": "2026-09-15T07:39:38.600Z"
     },
     "dpwh-advisories": {
-      "consecutiveFailures": 797,
+      "consecutiveFailures": 798,
       "lastSuccessAt": "2026-08-09T03:43:39.628Z",
       "lastError": {
         "kind": "format",
@@ -197,10 +197,10 @@
       },
       "etag": "\"1786244373.997-0\"",
       "lastModified": "Sun, 09 Aug 2026 02:59:33 GMT",
-      "lastFailureAt": "2026-12-15T12:36:08.919Z"
+      "lastFailureAt": "2026-12-16T06:29:27.359Z"
     },
     "deped-central": {
-      "consecutiveFailures": 797,
+      "consecutiveFailures": 798,
       "lastSuccessAt": "2026-08-09T03:43:40.790Z",
       "lastError": {
         "kind": "http",
@@ -209,7 +209,7 @@
       },
       "etag": "\"62d82903ce538aead9f1314816a7267a\"",
       "lastModified": "Sat, 08 Aug 2026 23:25:34 GMT",
-      "lastFailureAt": "2026-12-15T12:36:06.823Z"
+      "lastFailureAt": "2026-12-16T06:29:25.280Z"
     },
     "deped-region3": {
       "consecutiveFailures": 17,
@@ -221,7 +221,7 @@
       }
     },
     "official-gazette": {
-      "consecutiveFailures": 797,
+      "consecutiveFailures": 798,
       "lastSuccessAt": "2026-08-09T03:43:40.014Z",
       "lastError": {
         "kind": "http",
@@ -230,19 +230,19 @@
       },
       "etag": "W/\"6408c917ba3876df047668e2d21121a4\"",
       "lastModified": "Fri, 07 Aug 2026 01:44:11 GMT",
-      "lastFailureAt": "2026-12-15T12:36:06.824Z"
+      "lastFailureAt": "2026-12-16T06:29:25.280Z"
     },
     "bulacan-pdrrmo": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T12:36:10.742Z",
+      "lastSuccessAt": "2026-12-16T06:29:29.004Z",
       "lastError": null,
-      "etag": "\"4d4ae5debdd39461c66c21255cb6ba29-gzip\"",
-      "lastModified": "Tue, 15 Dec 2026 03:35:22 GMT",
+      "etag": "\"4d46ce05fe1031c1b1b6276729961c1e-gzip\"",
+      "lastModified": "Wed, 16 Dec 2026 02:08:41 GMT",
       "lastFailureAt": "2026-11-19T21:26:09.145Z"
     },
     "bulacan-pdrrmo-facebook": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-15T12:36:06.821Z",
+      "lastSuccessAt": "2026-12-16T06:29:25.277Z",
       "lastError": null,
       "etag": null,
       "lastModified": null
