@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdatedAt": "2026-12-17T05:41:24.681Z",
-  "lastCheckedAt": "2026-12-17T22:45:21.012Z",
+  "lastUpdatedAt": "2026-12-18T02:10:37.130Z",
+  "lastCheckedAt": "2026-12-18T02:10:37.130Z",
   "board": [
     {
       "id": "malolos-city-website-d83d74c01d",
@@ -32,9 +32,9 @@
       "importanceScore": 100,
       "relevanceScore": 100,
       "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 62,
-      "freshnessScore": 46,
-      "totalScore": 92,
+      "urgencyScore": 76,
+      "freshnessScore": 41,
+      "totalScore": 94,
       "priorityRank": 1,
       "displayState": "priority",
       "revisions": 0,
@@ -71,9 +71,9 @@
       "importanceScore": 100,
       "relevanceScore": 100,
       "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 62,
-      "freshnessScore": 46,
-      "totalScore": 92,
+      "urgencyScore": 76,
+      "freshnessScore": 41,
+      "totalScore": 94,
       "priorityRank": 2,
       "displayState": "priority",
       "revisions": 0,
@@ -110,9 +110,9 @@
       "importanceScore": 100,
       "relevanceScore": 100,
       "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 62,
-      "freshnessScore": 46,
-      "totalScore": 92,
+      "urgencyScore": 76,
+      "freshnessScore": 41,
+      "totalScore": 94,
       "priorityRank": 3,
       "displayState": "priority",
       "revisions": 0,
@@ -149,9 +149,9 @@
       "importanceScore": 100,
       "relevanceScore": 100,
       "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 62,
-      "freshnessScore": 46,
-      "totalScore": 92,
+      "urgencyScore": 76,
+      "freshnessScore": 41,
+      "totalScore": 94,
       "priorityRank": 4,
       "displayState": "recent",
       "revisions": 0,
@@ -188,9 +188,9 @@
       "importanceScore": 100,
       "relevanceScore": 100,
       "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 62,
-      "freshnessScore": 46,
-      "totalScore": 92,
+      "urgencyScore": 76,
+      "freshnessScore": 41,
+      "totalScore": 94,
       "priorityRank": 5,
       "displayState": "recent",
       "revisions": 0,
@@ -227,49 +227,10 @@
       "importanceScore": 100,
       "relevanceScore": 52,
       "relevanceBasis": "central-luzon-named",
-      "urgencyScore": 62,
-      "freshnessScore": 47,
-      "totalScore": 78,
+      "urgencyScore": 76,
+      "freshnessScore": 42,
+      "totalScore": 80,
       "priorityRank": 6,
-      "displayState": "recent",
-      "revisions": 0,
-      "alsoReportedBy": [],
-      "isPriority": false,
-      "isNew": true
-    },
-    {
-      "id": "malolos-city-website-91ae798c5e",
-      "contentHash": "c59a7d6a87f11a2c",
-      "canonicalUrl": "https://maloloscity.gov.ph/nature-based-solution-ng-pamahalaang-lungsod-ng-malolos-binisita-ng-philippine-community-resilience-project-pcrp-upang-makita-at-pag-aralan",
-      "title": "Nature-based Solution ng Pamahalaang Lungsod ng Malolos, binisita ng Philippine Community Resilience Project (PCRP) upang makita at pag-aralan.",
-      "snippet": "Nagtungo sa Pamahalaang Lungsod ng Malolos upang pag-aralan ang kauna-unahang Nature-based Solution sa Pilipinas sina Cong.  Kenneth T. …",
-      "sourceExcerpt": "Nagtungo sa Pamahalaang Lungsod ng Malolos upang pag-aralan ang kauna-unahang Nature-based Solution sa Pilipinas sina Cong. Kenneth T. Gatchalian, 1st District Representative ng Valenzuela City kasama ang ilang mga delegado mula sa Bulacan State University (BulSU), University of the Philippines (UP), Department of Social Welfare and Development (DSWD), at ilang barangay official mula sa Bayan continue reading : Nature-based Solution ng Pamahalaang Lungsod ng Malolos, binisita ng Philippine Community Resilience Project (PCRP) upang makita at pag-aralan.",
-      "sourceId": "malolos-city-website",
-      "sourceName": "City Government of Malolos",
-      "sourceType": "Official public announcements from the city government.",
-      "sourceTier": 1,
-      "sourceAuthority": 100,
-      "sourceHomepage": "https://maloloscity.gov.ph/",
-      "announcementUrl": "https://maloloscity.gov.ph/nature-based-solution-ng-pamahalaang-lungsod-ng-malolos-binisita-ng-philippine-community-resilience-project-pcrp-upang-makita-at-pag-aralan/",
-      "category": "weather",
-      "isEmergency": false,
-      "isTranscribed": false,
-      "publishedAt": "2026-12-17T00:47:55.000Z",
-      "publishedAtIsKnown": true,
-      "discoveredAt": "2026-12-17T05:41:24.681Z",
-      "firstSeenAt": "2026-12-17T05:41:24.681Z",
-      "lastSeenAt": "2026-12-17T05:41:24.681Z",
-      "updatedAt": "2026-12-17T05:41:24.681Z",
-      "expiresAt": "2026-12-18T00:47:55.000Z",
-      "expiryBasis": "category-default:weather",
-      "status": "active",
-      "importanceScore": 92,
-      "relevanceScore": 100,
-      "relevanceBasis": "malolos-in-title",
-      "urgencyScore": 54,
-      "freshnessScore": 22,
-      "totalScore": 76,
-      "priorityRank": 7,
       "displayState": "recent",
       "revisions": 0,
       "alsoReportedBy": [],
@@ -278,6 +239,12 @@
     }
   ],
   "retired": [
+    {
+      "id": "malolos-city-website-91ae798c5e",
+      "contentHash": "c59a7d6a87f11a2c",
+      "retiredAt": "2026-12-18T02:10:37.130Z",
+      "reason": "expired"
+    },
     {
       "id": "bulacan-province-dbc7741130",
       "contentHash": "ff51b0c1fe9e6f69",
@@ -434,35 +401,35 @@
       "consecutiveFailures": 0,
       "lastFailureAt": "2026-09-22T04:46:58.780Z",
       "lastError": null,
-      "lastSuccessAt": "2026-12-17T22:45:21.604Z",
+      "lastSuccessAt": "2026-12-18T02:10:37.707Z",
       "etag": null,
       "lastModified": "Thu, 17 Dec 2026 01:01:15 GMT"
     },
     "malolos-cio-facebook": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T22:45:21.053Z",
+      "lastSuccessAt": "2026-12-18T02:10:37.171Z",
       "lastError": null,
       "etag": null,
       "lastModified": null
     },
     "bulacan-province": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T22:45:22.828Z",
+      "lastSuccessAt": "2026-12-18T02:10:39.258Z",
       "lastError": null,
-      "etag": "\"64753db305d878f6364a9a79ef27dd85-gzip\"",
-      "lastModified": "Wed, 16 Dec 2026 08:47:27 GMT",
+      "etag": "\"b3a7f4ba8768028ca651c33512e7b693-gzip\"",
+      "lastModified": "Fri, 18 Dec 2026 00:45:29 GMT",
       "lastFailureAt": "2026-11-19T21:26:09.144Z"
     },
     "pagasa-severe-weather": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T22:45:22.844Z",
+      "lastSuccessAt": "2026-12-18T02:10:39.376Z",
       "lastError": null,
       "etag": null,
       "lastModified": null,
       "lastFailureAt": "2026-09-15T07:39:38.600Z"
     },
     "dpwh-advisories": {
-      "consecutiveFailures": 804,
+      "consecutiveFailures": 805,
       "lastSuccessAt": "2026-08-09T03:43:39.628Z",
       "lastError": {
         "kind": "format",
@@ -471,10 +438,10 @@
       },
       "etag": "\"1786244373.997-0\"",
       "lastModified": "Sun, 09 Aug 2026 02:59:33 GMT",
-      "lastFailureAt": "2026-12-17T22:45:22.144Z"
+      "lastFailureAt": "2026-12-18T02:10:38.570Z"
     },
     "deped-central": {
-      "consecutiveFailures": 804,
+      "consecutiveFailures": 805,
       "lastSuccessAt": "2026-08-09T03:43:40.790Z",
       "lastError": {
         "kind": "http",
@@ -483,7 +450,7 @@
       },
       "etag": "\"62d82903ce538aead9f1314816a7267a\"",
       "lastModified": "Sat, 08 Aug 2026 23:25:34 GMT",
-      "lastFailureAt": "2026-12-17T22:45:21.057Z"
+      "lastFailureAt": "2026-12-18T02:10:37.175Z"
     },
     "deped-region3": {
       "consecutiveFailures": 17,
@@ -495,7 +462,7 @@
       }
     },
     "official-gazette": {
-      "consecutiveFailures": 804,
+      "consecutiveFailures": 805,
       "lastSuccessAt": "2026-08-09T03:43:40.014Z",
       "lastError": {
         "kind": "http",
@@ -504,19 +471,19 @@
       },
       "etag": "W/\"6408c917ba3876df047668e2d21121a4\"",
       "lastModified": "Fri, 07 Aug 2026 01:44:11 GMT",
-      "lastFailureAt": "2026-12-17T22:45:21.058Z"
+      "lastFailureAt": "2026-12-18T02:10:37.175Z"
     },
     "bulacan-pdrrmo": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T22:45:23.266Z",
+      "lastSuccessAt": "2026-12-18T02:10:39.480Z",
       "lastError": null,
-      "etag": "\"809ea66b51f300f825ab792cfb1d378b-gzip\"",
-      "lastModified": "Thu, 17 Dec 2026 01:26:53 GMT",
+      "etag": "\"04ed7d5b74b0449b32888f54f4270109-gzip\"",
+      "lastModified": "Fri, 18 Dec 2026 01:07:40 GMT",
       "lastFailureAt": "2026-11-19T21:26:09.145Z"
     },
     "bulacan-pdrrmo-facebook": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T22:45:21.056Z",
+      "lastSuccessAt": "2026-12-18T02:10:37.173Z",
       "lastError": null,
       "etag": null,
       "lastModified": null
